@@ -163,3 +163,82 @@ title = "Drake - Hotline Bling"
 artist = "Lyrics Of The Song"
 genre = "Music"
 year = 1
+
+[[track]]
+path = "/home/devansh/Music/Western/Ed Sheeran - Shape of You.opus"
+title = "Shape of You"
+artist = "Ed Sheeran"
+album = "Shape of You"
+genre = "Music"
+year = 1
+
+[[track]]
+path = "/home/devansh/Music/Western/G-Eazy - G-Eazy X Bebe Rexha - Me, Myself & I (Official Audio).opus"
+title = "G-Eazy X Bebe Rexha - Me, Myself & I (Official Audio)"
+artist = "G-Eazy"
+genre = "Music"
+year = 1
+
+[[track]]
+path = "/home/devansh/Music/Western/Jaymes Young - Infinity.opus"
+title = "Infinity"
+artist = "Jaymes Young"
+album = "Feel Something"
+genre = "Music"
+year = 1
+
+[[track]]
+path = "/home/devansh/Music/Western/Kendrick Lamar, SZA - All The Stars (From ＂Black Panther： The Album＂).opus"
+title = "All The Stars (From \"Black Panther: The Album\")"
+artist = "Kendrick Lamar, SZA"
+album = "All The Stars"
+genre = "Music"
+year = 1
+
+[[track]]
+path = "/home/devansh/Music/Western/Nero - Promises (Skrillex & Nero Remix).opus"
+title = "Promises (Skrillex & Nero Remix)"
+artist = "Nero"
+album = "Gaming Music 2024"
+genre = "Music"
+year = 1
+
+[[track]]
+path = "/home/devansh/Music/Western/Pitbull, Marc Anthony - Rain Over Me.opus"
+title = "Rain Over Me"
+artist = "Pitbull, Marc Anthony"
+album = "Planet Pit"
+genre = "Music"
+year = 1
+
+[[track]]
+path = "/home/devansh/Music/Western/Sasha Alex Sloan - Dancing With Your Ghost.opus"
+title = "Dancing With Your Ghost"
+artist = "Sasha Alex Sloan"
+album = "Dancing With Your Ghost"
+genre = "Music"
+year = 1
+
+[[track]]
+path = "/home/devansh/Music/Western/Serena - Safari.opus"
+title = "Safari"
+artist = "Serena"
+album = "Safari"
+genre = "Music"
+year = 1
+
+[[track]]
+path = "/home/devansh/Music/Western/Véyah - Narcissist.opus"
+title = "Narcissist"
+artist = "Véyah"
+album = "Narcissist"
+genre = "Music"
+year = 1
+
+[[track]]
+path = "/home/devansh/Music/Western/William Singe - Rush.opus"
+title = "Rush"
+artist = "William Singe"
+album = "Rush"
+genre = "Music"
+year = 1

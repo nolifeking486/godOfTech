@@ -24,6 +24,7 @@ p:bind("alt+g", "Download current track", function()
 
 	local handle, err = cliamp.exec.run("yt-dlp", {
 		"-x",
+		"-v",
 		"--audio-format",
 		"opus",
 		"--audio-quality",

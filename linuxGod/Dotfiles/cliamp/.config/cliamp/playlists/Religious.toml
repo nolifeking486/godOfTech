@@ -21,6 +21,7 @@ artist = "Jitesh Panchal"
 album = "Bhasm Aarti (Shat Koti Naman)"
 genre = "Music"
 year = 1
+duration_secs = 122
 
 [[track]]
 path = "/home/devansh/Music/Religious/Mystica Music - Complete Rudri Path with Lyrics ｜ Vedic Chanting by 21 Brahmins.opus"
@@ -46,3 +47,12 @@ album = "Sunderkand"
 genre = "Music"
 year = 1
 duration_secs = 3410
+
+[[track]]
+path = "/home/devansh/Music/Religious/Brahmins - Om Chants 108 Times By Brahmins.opus"
+title = "Om Chants 108 Times By Brahmins"
+artist = "Brahmins"
+album = "Shiva Songs"
+genre = "Music"
+year = 1
+duration_secs = 1841
