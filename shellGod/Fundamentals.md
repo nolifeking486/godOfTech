@@ -1,7 +1,9 @@
+<!-- markdownlint-disable MD013 -->
+
 # Introduction
 
-* BASH : Bourne Again Shell.
-* It is CLI (Command Line Interpreter), interface between User and OS
+- BASH : Bourne Again Shell.
+- It is CLI (Command Line Interpreter), interface between User and OS
 
 ## Commands
 
@@ -16,6 +18,9 @@ including built-in commands and CLI programs
 `cp` : copy files and directories  
 `mv` : move files/dirs, rename files/dirs  
 `open` : open files/dirs using default apps  
+`find` : find files/dir and do some extra things  
+`mkdir` : make dir and parents if required
+`history` : show history of commands executed
 
 ### C++
 
