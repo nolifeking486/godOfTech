@@ -22,16 +22,4 @@ all changes made described briefly
 ## Cliamp
 
 - created local playlists
-
-```bash
-for dir in *
-    if test -d "$dir" -a "$dir" != "cliamp"
-        cliamp playlist create "$dir"
-        if count "$dir"/* >/dev/null
-            cliamp playlist add "$dir" "$dir"/*
-        end
-    end
-end
-```
-
 - add custom plugin to save track with album art using yt-dlp on keypress `alt g`.

@@ -1,5 +1,5 @@
 [[track]]
-path = "western/Ariana Grande, Lil Wayne - Let Me Love You.opus"
+path = "/home/devansh/Music/western/Ariana Grande, Lil Wayne - Let Me Love You.opus"
 title = "Let Me Love You"
 artist = "Ariana Grande, Lil Wayne"
 album = "Dangerous Woman"
@@ -7,7 +7,7 @@ genre = "Music"
 year = 1
 
 [[track]]
-path = "western/Bebe Rexha - I Got You.opus"
+path = "/home/devansh/Music/western/Bebe Rexha - I Got You.opus"
 title = "I Got You"
 artist = "Bebe Rexha"
 album = "All Your Fault: Pt. 1"
@@ -15,14 +15,14 @@ genre = "Music"
 year = 1
 
 [[track]]
-path = "western/Billion Stars - Drake - One Dance ft. Wizkid & Kyla.opus"
+path = "/home/devansh/Music/western/Billion Stars - Drake - One Dance ft. Wizkid & Kyla.opus"
 title = "Drake - One Dance ft. Wizkid & Kyla"
 artist = "Billion Stars"
 genre = "Music"
 year = 1
 
 [[track]]
-path = "western/Charlie Puth - Attention.opus"
+path = "/home/devansh/Music/western/Charlie Puth - Attention.opus"
 title = "Attention"
 artist = "Charlie Puth"
 album = "Attention"
@@ -30,7 +30,7 @@ genre = "Music"
 year = 1
 
 [[track]]
-path = "western/Cheat Codes, Dante Klein - Let Me Hold You (Turn Me On).opus"
+path = "/home/devansh/Music/western/Cheat Codes, Dante Klein - Let Me Hold You (Turn Me On).opus"
 title = "Let Me Hold You (Turn Me On)"
 artist = "Cheat Codes, Dante Klein"
 album = "Let Me Hold You (Turn Me On)"
@@ -38,7 +38,7 @@ genre = "Music"
 year = 1
 
 [[track]]
-path = "western/Chris Brown - Back To Sleep.opus"
+path = "/home/devansh/Music/western/Chris Brown - Back To Sleep.opus"
 title = "Back To Sleep"
 artist = "Chris Brown"
 album = "Royalty (Deluxe Version)"
@@ -46,14 +46,14 @@ genre = "Music"
 year = 1
 
 [[track]]
-path = "western/Chris Brown - Chris Brown - Back To Sleep REMIX ft. Usher, ZAYN.opus"
+path = "/home/devansh/Music/western/Chris Brown - Chris Brown - Back To Sleep REMIX ft. Usher, ZAYN.opus"
 title = "Chris Brown - Back To Sleep REMIX ft. Usher, ZAYN"
 artist = "Chris Brown"
 genre = "Music"
 year = 1
 
 [[track]]
-path = "western/Chris Brown - Under The Influence.opus"
+path = "/home/devansh/Music/western/Chris Brown - Under The Influence.opus"
 title = "Under The Influence"
 artist = "Chris Brown"
 album = "Indigo (Extended)"
@@ -61,7 +61,7 @@ genre = "Music"
 year = 1
 
 [[track]]
-path = "western/Chris Brown, Drake - No Guidance.opus"
+path = "/home/devansh/Music/western/Chris Brown, Drake - No Guidance.opus"
 title = "No Guidance"
 artist = "Chris Brown, Drake"
 album = "Indigo"
@@ -69,7 +69,7 @@ genre = "Music"
 year = 1
 
 [[track]]
-path = "western/Chris Brown, Lil Wayne, Tyga - Loyal.opus"
+path = "/home/devansh/Music/western/Chris Brown, Lil Wayne, Tyga - Loyal.opus"
 title = "Loyal"
 artist = "Chris Brown, Lil Wayne, Tyga"
 album = "X (Expanded Edition)"
@@ -77,7 +77,7 @@ genre = "Music"
 year = 1
 
 [[track]]
-path = "western/Chris Brown, Ludacris - Wet The Bed.opus"
+path = "/home/devansh/Music/western/Chris Brown, Ludacris - Wet The Bed.opus"
 title = "Wet The Bed"
 artist = "Chris Brown, Ludacris"
 album = "F.A.M.E. (Expanded Edition)"
@@ -85,7 +85,7 @@ genre = "Music"
 year = 1
 
 [[track]]
-path = "western/DJ Snake, Justin Bieber - Let Me Love You.opus"
+path = "/home/devansh/Music/western/DJ Snake, Justin Bieber - Let Me Love You.opus"
 title = "Let Me Love You"
 artist = "DJ Snake, Justin Bieber"
 album = "Encore"
@@ -93,7 +93,7 @@ genre = "Music"
 year = 1
 
 [[track]]
-path = "western/Doja Cat - So High.opus"
+path = "/home/devansh/Music/western/Doja Cat - So High.opus"
 title = "So High"
 artist = "Doja Cat"
 album = "So High"
@@ -101,7 +101,7 @@ genre = "Music"
 year = 1
 
 [[track]]
-path = "western/Doja Cat - Streets.opus"
+path = "/home/devansh/Music/western/Doja Cat - Streets.opus"
 title = "Streets"
 artist = "Doja Cat"
 album = "Hot Pink"
@@ -109,7 +109,7 @@ genre = "Music"
 year = 1
 
 [[track]]
-path = "western/Drake - God's Plan.opus"
+path = "/home/devansh/Music/western/Drake - God's Plan.opus"
 title = "God's Plan"
 artist = "Drake"
 album = "Scorpion"
@@ -117,7 +117,7 @@ genre = "Music"
 year = 1
 
 [[track]]
-path = "western/French Montana, Swae Lee - Unforgettable.opus"
+path = "/home/devansh/Music/western/French Montana, Swae Lee - Unforgettable.opus"
 title = "Unforgettable"
 artist = "French Montana, Swae Lee"
 album = "Jungle Rules"
@@ -125,7 +125,7 @@ genre = "Music"
 year = 1
 
 [[track]]
-path = "western/G-Eazy, Bebe Rexha - Me, Myself & I.opus"
+path = "/home/devansh/Music/western/G-Eazy, Bebe Rexha - Me, Myself & I.opus"
 title = "Me, Myself & I"
 artist = "G-Eazy, Bebe Rexha"
 album = "When It's Dark Out"
@@ -133,7 +133,7 @@ genre = "Music"
 year = 1
 
 [[track]]
-path = "western/G-Eazy, Charlie Puth - Sober.opus"
+path = "/home/devansh/Music/western/G-Eazy, Charlie Puth - Sober.opus"
 title = "Sober"
 artist = "G-Eazy, Charlie Puth"
 album = "The Beautiful & Damned"
@@ -141,14 +141,14 @@ genre = "Music"
 year = 1
 
 [[track]]
-path = "western/Lyrics Of The Song - Drake - Hotline Bling.opus"
+path = "/home/devansh/Music/western/Lyrics Of The Song - Drake - Hotline Bling.opus"
 title = "Drake - Hotline Bling"
 artist = "Lyrics Of The Song"
 genre = "Music"
 year = 1
 
 [[track]]
-path = "western/Pitbull, Marc Anthony - Rain Over Me.opus"
+path = "/home/devansh/Music/western/Pitbull, Marc Anthony - Rain Over Me.opus"
 title = "Rain Over Me"
 artist = "Pitbull, Marc Anthony"
 album = "Planet Pit"
@@ -156,7 +156,7 @@ genre = "Music"
 year = 1
 
 [[track]]
-path = "western/Shakira, Wyclef Jean - Hips Don't Lie.opus"
+path = "/home/devansh/Music/western/Shakira, Wyclef Jean - Hips Don't Lie.opus"
 title = "Hips Don't Lie"
 artist = "Shakira, Wyclef Jean"
 album = "Oral Fixation, Vol. 2"
@@ -164,7 +164,7 @@ genre = "Music"
 year = 1
 
 [[track]]
-path = "western/The Weeknd - Attention.opus"
+path = "/home/devansh/Music/western/The Weeknd - Attention.opus"
 title = "Attention"
 artist = "The Weeknd"
 album = "Starboy"
@@ -172,7 +172,7 @@ genre = "Music"
 year = 1
 
 [[track]]
-path = "western/William Singe - Rush.opus"
+path = "/home/devansh/Music/western/William Singe - Rush.opus"
 title = "Rush"
 artist = "William Singe"
 album = "Rush"
