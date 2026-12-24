@@ -46,13 +46,29 @@ Step 4: Real Run
 systemd-inhibit --what=sleep:idle --who=backup --why="backup running" rsync -rt --exclude='/lost+found' --progress /mnt/Molecules/ /run/media/devansh/Elements/molecules_backup/
 ```
 
-Step 5: Verify checksums, FAILED means improper copy so delete the file from ELEMENTS and redo the particular file. Do only for 1st copy of any file,  
-Mirrors, in a few months
+Step 5: Verify checksums
+
+keep the old list and use it to catch silent corruption in files you haven't changed, FAILED means modified file or corrupted/problematic
 
 ```
-cd /mnt/Molecules; and find . -path ./lost+found -prune -o -type f -print0 | sort -z | xargs -0 sha256sum > ~/molecules.sha256
-cd /run/media/devansh/Elements/molecules_backup; and sha256sum -c --quiet ~/molecules.sha256
+cp ~/molecules.sha256 ~/molecules.sha256.old
+cd /mnt/Molecules; and sha256sum -c --quiet --ignore-missing ~/molecules.sha256.old
 ```
+
+new list written to a temporary name and moved into place if hashing succeeds
+
+```
+cd /mnt/Molecules; and find . -path ./lost+found -prune -o -type f -print0 | sort -z | xargs -0 sha256sum > ~/molecules.sha256.new; and mv ~/molecules.sha256.new ~/molecules.sha256
+```
+
+check elements against new hash
+
+```
+cd /run/media/devansh/Elements/molecules_backup; and sha256sum -c --quiet ~/molecules.sha256
+cd ~
+```
+
+after this either delete '.old' or keep it as a dated copy yyyy-mm-dd format
 
 ### Do Periodically
 
