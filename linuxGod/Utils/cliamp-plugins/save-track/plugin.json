@@ -1,0 +1,9 @@
+{
+  "abi": 1,
+  "id": "save-track",
+  "name": "Save Track",
+  "version": "0.2.0",
+  "description": "Download the current track as opus with album art via yt-dlp.",
+  "permissions": ["keymap", "exec"],
+  "keys": {"alt+g": "Download current track"}
+}
