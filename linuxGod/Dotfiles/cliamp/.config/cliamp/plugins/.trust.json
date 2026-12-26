@@ -1,12 +1,20 @@
 {
   "version": 1,
   "plugins": {
-    "save-track": "a3081e1f55fdaaaa5a795e100b3fe7fb4e91388c294d8dcc138ead833cca1829"
+    "save-track": "11df0f5fc1835253b383478b7d125639e67fa7d1eac58000942c2690cab67767",
+    "ytmusic": "e5cbfb136dfa4deaaa7a0f49ee56882cb8d834300288c22319d92b9632b530fd"
   },
   "permissions": {
     "save-track": [
       "keymap",
       "exec"
+    ],
+    "ytmusic": [
+      "provider",
+      "http",
+      "credentials",
+      "browser",
+      "catalog"
     ]
   }
 }
