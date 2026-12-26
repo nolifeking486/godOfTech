@@ -34,6 +34,12 @@ find /mnt/Molecules -path /mnt/Molecules/lost+found -prune -o -name '*[:*?"<>|]*
 find /mnt/Molecules -path /mnt/Molecules/lost+found -prune -o -print | awk '{k=tolower($0); if (k in s) print "COLLISION:", $0, "<->", s[k]; else s[k]=$0}'
 ```
 
+additionally for uneven casing:
+
+```
+find /mnt/Molecules -path /mnt/Molecules/lost+found -prune -o -name '*[[:upper:]]*' -print
+```
+
 Step 3: Dry Run
 
 ```
